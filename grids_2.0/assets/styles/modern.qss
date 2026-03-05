@@ -1,0 +1,330 @@
+/* ===== Global ===== */
+QMainWindow {
+    background-color: #1a1a1a;
+}
+
+QWidget {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #e0e0e0;
+}
+
+/* ===== Menu Bar ===== */
+QMenuBar {
+    background-color: #111111;
+    color: #4ade80;
+    border-bottom: 1px solid #2a2a2a;
+    font-size: 12px;
+    padding: 2px 0px;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 4px 10px;
+    color: #4ade80;
+}
+
+QMenuBar::item:selected {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+QMenuBar::item:pressed {
+    background-color: #333333;
+}
+
+QMenu {
+    background-color: #1e1e1e;
+    border: 1px solid #333333;
+    padding: 4px 0px;
+}
+
+QMenu::item {
+    padding: 6px 30px 6px 20px;
+    color: #4ade80;
+    font-size: 12px;
+}
+
+QMenu::item:selected {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+QMenu::item:disabled {
+    color: #555555;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: #333333;
+    margin: 4px 8px;
+}
+
+QMenu::indicator {
+    width: 14px;
+    height: 14px;
+    margin-left: 6px;
+}
+
+QMenu::indicator:checked {
+    image: none;
+    background-color: #4ade80;
+    border-radius: 3px;
+    width: 8px;
+    height: 8px;
+    margin-left: 9px;
+}
+
+/* ===== Toolbar ===== */
+#Toolbar {
+    background-color: #111111;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+#ToolbarBtn {
+    background-color: transparent;
+    border: none;
+    border-radius: 4px;
+    color: #b0b0b0;
+    font-size: 14px;
+    padding: 2px;
+}
+
+#ToolbarBtn:hover {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+#ToolbarBtn:pressed {
+    background-color: #333333;
+}
+
+/* ===== Center Nav Buttons ===== */
+#NavGroup {
+    background: transparent;
+    border: none;
+}
+
+#NavBtn {
+    background-color: transparent;
+    border: none;
+    border-radius: 4px;
+    color: #777777;
+    font-size: 15px;
+    padding: 2px 4px;
+    border-bottom: 2px solid transparent;
+}
+
+#NavBtn:hover {
+    color: #ffffff;
+}
+
+#NavBtn:checked {
+    color: #ffffff;
+    border-bottom: 2px solid #4ade80;
+}
+
+#ToolbarSearch {
+    background-color: #222222;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    color: #c0c0c0;
+    font-size: 12px;
+    padding: 2px 10px;
+}
+
+#ToolbarSearch:focus {
+    border-color: #4ade80;
+}
+
+#ToolbarSearch::placeholder {
+    color: #666666;
+}
+
+/* ===== Main Area ===== */
+#MainArea {
+    background-color: #1a1a1a;
+}
+
+/* ===== Login Button ===== */
+#LoginBtn {
+    background-color: #555555;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    border: none;
+    border-radius: 4px;
+}
+
+#LoginBtn:hover {
+    background-color: #666666;
+}
+
+#LoginBtn:disabled {
+    background-color: #3a3a3a;
+    color: #777777;
+}
+
+/* ===== Back Button ===== */
+#BackBtn {
+    background-color: transparent;
+    color: #8e8e8e;
+    border: 1px solid #3a3a3a;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+#BackBtn:hover {
+    background-color: #2a2a2a;
+    color: #c8c8c8;
+}
+
+/* ===== Scroll Area ===== */
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+QScrollBar:vertical {
+    border: none;
+    background: transparent;
+    width: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #363636;
+    min-height: 20px;
+    border-radius: 4px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* ===== Cards / Grid Items ===== */
+#MediaCard {
+    background-color: #222222;
+    border-radius: 4px;
+    border: 1px solid #2a2a2a;
+}
+
+#MediaCard:hover {
+    border-color: #404040;
+}
+
+
+/* ===== Toolbar Extensions ===== */
+#ToolbarGroup {
+    background: transparent;
+}
+
+QToolButton#ToolbarBtn {
+    background-color: transparent;
+    border: none;
+    border-radius: 4px;
+    color: #b0b0b0;
+    font-size: 13px;
+    padding: 2px 4px;
+}
+
+QToolButton#ToolbarBtn:hover {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+QToolButton#ToolbarBtn:checked,
+QPushButton#ToolbarBtn:checked {
+    color: #ffffff;
+    border-bottom: 2px solid #4ade80;
+}
+
+QToolButton#ToolbarBtn::menu-indicator {
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+    width: 8px;
+    right: 2px;
+}
+
+/* ===== DM Drawer ===== */
+#DmPanel {
+    background-color: #1f1f1f;
+    border-left: 1px solid #333333;
+}
+
+QPushButton#DmIconBtn {
+    background-color: transparent;
+    border: none;
+    color: #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+QPushButton#DmIconBtn:hover {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+QLineEdit#DmSearch {
+    background-color: #2b2b2b;
+    border: 1px solid #3b3b3b;
+    border-radius: 5px;
+    color: #dddddd;
+    padding: 5px 8px;
+    font-size: 12px;
+}
+
+QLabel#DmTabActive {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 2px;
+}
+
+QLabel#DmTab {
+    color: #8d8d8d;
+    font-size: 13px;
+}
+
+QScrollArea#DmScroll {
+    border: none;
+    background-color: transparent;
+}
+
+QFrame#DmRow {
+    background-color: transparent;
+    border-radius: 4px;
+}
+
+QFrame#DmRow:hover {
+    background-color: #2a2a2a;
+}
+
+QLabel#DmAvatar {
+    background-color: #3b3b3b;
+    color: #ffffff;
+    border-radius: 18px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+QLabel#DmName {
+    color: #f0f0f0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+QLabel#DmPreview {
+    color: #9f9f9f;
+    font-size: 12px;
+}
+
+QLabel#DmAge {
+    color: #8a8a8a;
+    font-size: 11px;
+}
+
+QLabel#DmUnread {
+    color: #4fc3ff;
+    font-size: 16px;
+}

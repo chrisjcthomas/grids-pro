@@ -1,0 +1,6 @@
+PySide6
+instagrapi
+pillow
+python-dotenv
+requests
+keyring
